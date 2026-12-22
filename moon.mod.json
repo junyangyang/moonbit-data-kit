@@ -1,0 +1,6 @@
+{
+  "name": "junyangyang/moonbit-data-kit",
+  "version": "0.1.0",
+  "description": "CSV/JSON data processing toolkit for MoonBit",
+  "license": "MIT"
+}
